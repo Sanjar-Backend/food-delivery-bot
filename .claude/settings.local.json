@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ПК\\\\PycharmProjects\\\\food-delivery-bot\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ПК\\\\PycharmProjects\\\\food-delivery-bot\" -File)",
+      "Bash(Select-Object Name)"
+    ]
+  }
+}
